@@ -1,31 +1,9 @@
-# 最优化：建模、算法与理论（第二版）
+# Optimization: Modeling, Algorithms and Theory
 
-## 项目简介
+English | [简体中文](README_CN.md)
 
-官方网址：[最优化：建模、算法与理论/最优化计算方法 (pku.edu.cn)](https://bicmr.pku.edu.cn/~wenzw/optbook.html)
+Chinese study notes for the second edition of *Optimization: Modeling, Algorithms and Theory*, with the original and annotated textbook PDFs.
 
-《最优化：建模、算法与理论》中文版学习笔记，包含原版与注释版pdf教材（第二版）。
+Read the [study notes](最优化：建模、算法与理论.md), the [original textbook](原版教材/) or the [annotated copy](注释版教材/). The authors also maintain a [textbook website](https://bicmr.pku.edu.cn/~wenzw/optbook.html).
 
-## 阅读笔记
-
-笔者对本书的学习尚未完成，具体的笔记分会随阅读进度进行更新，速度不定。
-
-**最后更新时间：**2022.8.15
-
-**目前进度：**
-
-第1章：全部完成
-
-第2章：全部完成
-
-第3章：进度3.1.1
-
-第4章：未开始
-
-第5章：未开始
-
-第6章：未开始
-
-第7章：未开始
-
-第8章：未开始
+The August 15, 2022 update covers chapters 1 and 2 and reaches section 3.1.1 of chapter 3. Chapters 4 through 8 have no notes yet.
